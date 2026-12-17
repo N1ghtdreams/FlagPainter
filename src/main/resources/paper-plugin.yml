@@ -1,0 +1,5 @@
+name: FlagPainter
+version: 1.0.0
+main: com.example.flagpainter.FlagPainterPlugin
+api-version: "1.21"
+description: Malt Flaggen in einem GUI und renderte sie als Karten fuer Item-Frames.
